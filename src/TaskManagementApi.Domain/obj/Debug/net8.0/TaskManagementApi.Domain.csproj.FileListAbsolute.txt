@@ -1,0 +1,12 @@
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\bin\Debug\net8.0\TaskManagementApi.Domain.deps.json
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\bin\Debug\net8.0\TaskManagementApi.Domain.dll
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\bin\Debug\net8.0\TaskManagementApi.Domain.pdb
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\TaskManagementApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\TaskManagementApi.Domain.AssemblyInfoInputs.cache
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\TaskManagementApi.Domain.AssemblyInfo.cs
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\TaskManagementApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\TaskManagementApi.Domain.dll
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\refint\TaskManagementApi.Domain.dll
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\TaskManagementApi.Domain.pdb
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\ref\TaskManagementApi.Domain.dll
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Domain\obj\Debug\net8.0\TaskManagementApi.Domain.csproj.AssemblyReference.cache

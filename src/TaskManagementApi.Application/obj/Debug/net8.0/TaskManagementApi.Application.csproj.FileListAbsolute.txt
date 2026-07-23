@@ -1,0 +1,15 @@
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\bin\Debug\net8.0\TaskManagementApi.Application.deps.json
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\bin\Debug\net8.0\TaskManagementApi.Application.dll
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\bin\Debug\net8.0\TaskManagementApi.Application.pdb
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\bin\Debug\net8.0\TaskManagementApi.Domain.dll
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\bin\Debug\net8.0\TaskManagementApi.Domain.pdb
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\TaskManagementApi.Application.csproj.AssemblyReference.cache
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\TaskManagementApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\TaskManagementApi.Application.AssemblyInfoInputs.cache
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\TaskManagementApi.Application.AssemblyInfo.cs
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\TaskManagementApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\TaskManagementApi.Application.csproj.CopyComplete
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\TaskManagementApi.Application.dll
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\refint\TaskManagementApi.Application.dll
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\TaskManagementApi.Application.pdb
+C:\Users\rumey\OneDrive\Masaüstü\repos\TaskManagementApi\src\TaskManagementApi.Application\obj\Debug\net8.0\ref\TaskManagementApi.Application.dll
